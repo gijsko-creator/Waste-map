@@ -1,0 +1,13 @@
+Facility_INSPIRE_ID,nameOfFeature,pointGeometryLat,pointGeometryLon,city,countryCode,mainActivityCode,mainActivityName
+S01,Sample site 01 (steel),52.48,4.60,IJmuiden,NL,2(b),Production of pig iron or steel
+S02,Sample site 02 (refinery),51.90,4.30,Rotterdam,NL,1(a),Mineral oil and gas refineries
+S03,Sample site 03 (power plant),53.44,6.83,Eemshaven,NL,1(c),Thermal power stations and other combustion installations
+S04,Sample site 04 (paper mill),52.21,5.97,Apeldoorn,NL,6(b),Production of paper and board
+S05,Sample site 05 (dairy),53.20,5.80,Leeuwarden,NL,8(c),Treatment and processing of milk
+S06,Sample site 06 (glass),51.98,5.90,Arnhem,NL,3(e),Manufacture of glass
+S07,Sample site 07 (bricks),51.84,5.86,Nijmegen,NL,3(g),Manufacture of ceramic products
+S08,Sample site 08 (plastics),50.99,5.80,Geleen,NL,4(a)(viii),Basic plastic materials
+S09,Sample site 09 (waste incinerator),52.40,4.83,Amsterdam,NL,5(b),Incineration of non-hazardous waste
+S10,Sample site 10 (food),51.44,5.48,Eindhoven,NL,8(b)(ii),Food and beverage from vegetable raw materials
+S11,Sample site 11 (galvanising),51.69,5.30,'s-Hertogenbosch,NL,2(c)(iii),Application of protective fused metal coats
+S12,Sample site 12 (pig farm),51.58,5.85,Venray,NL,7(a)(ii),Intensive rearing of pigs

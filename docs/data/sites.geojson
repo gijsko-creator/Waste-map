@@ -1,0 +1,359 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.6,
+     52.48
+    ]
+   },
+   "properties": {
+    "site_id": "S01",
+    "name": "Sample site 01 (steel)",
+    "city": "IJmuiden",
+    "activity": "Production of pig iron or steel",
+    "waste_chapter": "10",
+    "waste_chapter_name": "Wastes from thermal processes",
+    "waste_sub_chapters": [
+     "10 02"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 4000,
+     "HW_R": 0,
+     "NONHW_D": 0,
+     "NONHW_R": 250000
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3,
+     51.9
+    ]
+   },
+   "properties": {
+    "site_id": "S02",
+    "name": "Sample site 02 (refinery)",
+    "city": "Rotterdam",
+    "activity": "Mineral oil and gas refineries",
+    "waste_chapter": "05",
+    "waste_chapter_name": "Wastes from petroleum refining, natural gas purification and pyrolytic treatment of coal",
+    "waste_sub_chapters": [
+     "05 01"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 3000,
+     "HW_R": 6000,
+     "NONHW_D": 0,
+     "NONHW_R": 0
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.83,
+     53.44
+    ]
+   },
+   "properties": {
+    "site_id": "S03",
+    "name": "Sample site 03 (power plant)",
+    "city": "Eemshaven",
+    "activity": "Thermal power stations and other combustion installations",
+    "waste_chapter": "10",
+    "waste_chapter_name": "Wastes from thermal processes",
+    "waste_sub_chapters": [
+     "10 01"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 0,
+     "HW_R": 0,
+     "NONHW_D": 0,
+     "NONHW_R": 90000
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.97,
+     52.21
+    ]
+   },
+   "properties": {
+    "site_id": "S04",
+    "name": "Sample site 04 (paper mill)",
+    "city": "Apeldoorn",
+    "activity": "Production of paper and board",
+    "waste_chapter": "03",
+    "waste_chapter_name": "Wastes from wood processing and the production of panels and furniture, pulp, paper and cardboard",
+    "waste_sub_chapters": [
+     "03 03",
+     "03 01"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 0,
+     "HW_R": 0,
+     "NONHW_D": 5000,
+     "NONHW_R": 40000
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8,
+     53.2
+    ]
+   },
+   "properties": {
+    "site_id": "S05",
+    "name": "Sample site 05 (dairy)",
+    "city": "Leeuwarden",
+    "activity": "Treatment and processing of milk",
+    "waste_chapter": "02",
+    "waste_chapter_name": "Wastes from agriculture, horticulture, aquaculture, forestry, hunting and fishing, food preparation and processing",
+    "waste_sub_chapters": [
+     "02 05"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 0,
+     "HW_R": 0,
+     "NONHW_D": 0,
+     "NONHW_R": 12000
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9,
+     51.98
+    ]
+   },
+   "properties": {
+    "site_id": "S06",
+    "name": "Sample site 06 (glass)",
+    "city": "Arnhem",
+    "activity": "Manufacture of glass",
+    "waste_chapter": "10",
+    "waste_chapter_name": "Wastes from thermal processes",
+    "waste_sub_chapters": [
+     "10 11"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 0,
+     "HW_R": 0,
+     "NONHW_D": 0,
+     "NONHW_R": 8000
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.86,
+     51.84
+    ]
+   },
+   "properties": {
+    "site_id": "S07",
+    "name": "Sample site 07 (bricks)",
+    "city": "Nijmegen",
+    "activity": "Manufacture of ceramic products",
+    "waste_chapter": "10",
+    "waste_chapter_name": "Wastes from thermal processes",
+    "waste_sub_chapters": [
+     "10 12"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 0,
+     "HW_R": 0,
+     "NONHW_D": 0,
+     "NONHW_R": 3000
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8,
+     50.99
+    ]
+   },
+   "properties": {
+    "site_id": "S08",
+    "name": "Sample site 08 (plastics)",
+    "city": "Geleen",
+    "activity": "Basic plastic materials",
+    "waste_chapter": "07",
+    "waste_chapter_name": "Wastes from organic chemical processes",
+    "waste_sub_chapters": [
+     "07 02"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 2500,
+     "HW_R": 0,
+     "NONHW_D": 0,
+     "NONHW_R": 7000
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83,
+     52.4
+    ]
+   },
+   "properties": {
+    "site_id": "S09",
+    "name": "Sample site 09 (waste incinerator)",
+    "city": "Amsterdam",
+    "activity": "Incineration of non-hazardous waste",
+    "waste_chapter": "19",
+    "waste_chapter_name": "Wastes from waste management facilities, off-site waste water treatment plants and the preparation of water intended for human consumption and water for industrial use",
+    "waste_sub_chapters": [
+     "19 01"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 20000,
+     "HW_R": 0,
+     "NONHW_D": 0,
+     "NONHW_R": 150000
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.48,
+     51.44
+    ]
+   },
+   "properties": {
+    "site_id": "S10",
+    "name": "Sample site 10 (food)",
+    "city": "Eindhoven",
+    "activity": "Food and beverage from vegetable raw materials",
+    "waste_chapter": "02",
+    "waste_chapter_name": "Wastes from agriculture, horticulture, aquaculture, forestry, hunting and fishing, food preparation and processing",
+    "waste_sub_chapters": [
+     "02 03",
+     "02 04",
+     "02 06",
+     "02 07"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 0,
+     "HW_R": 0,
+     "NONHW_D": 0,
+     "NONHW_R": 30000
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3,
+     51.69
+    ]
+   },
+   "properties": {
+    "site_id": "S11",
+    "name": "Sample site 11 (galvanising)",
+    "city": "'s-Hertogenbosch",
+    "activity": "Application of protective fused metal coats",
+    "waste_chapter": "11",
+    "waste_chapter_name": "Wastes from chemical surface treatment and coating of metals and other materials; non-ferrous hydro-metallurgy",
+    "waste_sub_chapters": [
+     "11 01",
+     "11 05"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 0,
+     "HW_R": 1500,
+     "NONHW_D": 0,
+     "NONHW_R": 0
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.85,
+     51.58
+    ]
+   },
+   "properties": {
+    "site_id": "S12",
+    "name": "Sample site 12 (pig farm)",
+    "city": "Venray",
+    "activity": "Intensive rearing of pigs",
+    "waste_chapter": "02",
+    "waste_chapter_name": "Wastes from agriculture, horticulture, aquaculture, forestry, hunting and fishing, food preparation and processing",
+    "waste_sub_chapters": [
+     "02 01"
+    ],
+    "year": 2023,
+    "tonnes": {
+     "HW_D": 0,
+     "HW_R": 0,
+     "NONHW_D": 0,
+     "NONHW_R": 9000
+    },
+    "source": "SAMPLE DATA, not real sites"
+   }
+  }
+ ],
+ "sample": true
+}

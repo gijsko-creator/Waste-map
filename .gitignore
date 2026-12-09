@@ -1,0 +1,7 @@
+# Files Git should ignore (never upload).
+# Raw EU downloads are large and can be downloaded again, so we keep them out of the repository.
+raw/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

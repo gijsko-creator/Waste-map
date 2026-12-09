@@ -1,0 +1,974 @@
+code,level,hazardous,chapter,sub_chapter,description
+01,1,False,01,,"Wastes resulting from exploration, mining, quarrying, and physical and chemical treatment of minerals"
+01 01,2,False,01,01 01,Wastes from mineral excavation
+01 01 01,3,False,01,01 01,Wastes from mineral metalliferous excavation
+01 01 02,3,False,01,01 01,Wastes from mineral non-metalliferous excavation
+01 03,2,False,01,01 03,Wastes from physical and chemical processing of metalliferous minerals
+01 03 04,3,True,01,01 03,Acid-generating tailings from processing of sulphide ore
+01 03 05,3,True,01,01 03,Other tailings containing hazardous substances
+01 03 06,3,False,01,01 03,Tailings other than those mentioned in 01 03 04 and 01 03 05
+01 03 07,3,True,01,01 03,Other wastes containing hazardous substances from physical and chemical processing of metalliferous minerals
+01 03 08,3,False,01,01 03,Dusty and powdery wastes other than those mentioned in 01 03 07
+01 03 09,3,False,01,01 03,Red mud from alumina production other than the wastes mentioned in 01 03 10
+01 03 10,3,True,01,01 03,Red mud from alumina production containing hazardous substances other than the wastes mentioned in 01 03 07
+01 03 99,3,False,01,01 03,Wastes not otherwise specified
+01 04,2,False,01,01 04,Wastes from physical and chemical processing of non-metalliferous minerals
+01 04 07,3,True,01,01 04,Wastes containing hazardous substances from physical and chemical processing of non-metalliferous minerals
+01 04 08,3,False,01,01 04,Waste gravel and crushed rocks other than those mentioned in 01 04 07
+01 04 09,3,False,01,01 04,Waste sand and clays
+01 04 10,3,False,01,01 04,Dusty and powdery wastes other than those mentioned in 01 04 07
+01 04 11,3,False,01,01 04,Wastes from potash and rock salt processing other than those mentioned in 01 04 07
+01 04 12,3,False,01,01 04,Tailings and other wastes from washing and cleaning of minerals other than those mentioned in 01 04 07 and 01 04 11
+01 04 13,3,False,01,01 04,Wastes from stone cutting and sawing other than those mentioned in 01 04 07
+01 04 99,3,False,01,01 04,Wastes not otherwise specified
+01 05,2,False,01,01 05,Drilling muds and other drilling wastes
+01 05 04,3,False,01,01 05,Freshwater drilling muds and wastes
+01 05 05,3,True,01,01 05,Oil-containing drilling muds and wastes
+01 05 06,3,True,01,01 05,Drilling muds and other drilling wastes containing hazardous substances
+01 05 07,3,False,01,01 05,Barite-containing drilling muds and wastes other than those mentioned in 01 05 05 and 01 05 06
+01 05 08,3,False,01,01 05,Chloride-containing drilling muds and wastes other than those mentioned in 01 05 05 and 01 05 06
+01 05 99,3,False,01,01 05,Wastes not otherwise specified
+02,1,False,02,,"Wastes from agriculture, horticulture, aquaculture, forestry, hunting and fishing, food preparation and processing"
+02 01,2,False,02,02 01,"Wastes from agriculture, horticulture, aquaculture, forestry, hunting and fishing"
+02 01 01,3,False,02,02 01,Sludges from washing and cleaning
+02 01 02,3,False,02,02 01,Animal-tissue waste
+02 01 03,3,False,02,02 01,Plant-tissue waste
+02 01 04,3,False,02,02 01,Waste plastics (except packaging)
+02 01 06,3,False,02,02 01,"Animal faeces, urine and manure (including spoiled straw), effluent, collected separately and treated off-site"
+02 01 07,3,False,02,02 01,Wastes from forestry
+02 01 08,3,True,02,02 01,Agrochemical waste containing hazardous substances
+02 01 09,3,False,02,02 01,Agrochemical waste other than those mentioned in 02 01 08
+02 01 10,3,False,02,02 01,Waste metal
+02 01 99,3,False,02,02 01,Wastes not otherwise specified
+02 02,2,False,02,02 02,"Wastes from the preparation and processing of meat, fish and other foods of animal origin"
+02 02 01,3,False,02,02 02,Sludges from washing and cleaning
+02 02 02,3,False,02,02 02,Animal-tissue waste
+02 02 03,3,False,02,02 02,Materials unsuitable for consumption or processing
+02 02 04,3,False,02,02 02,Sludges from on-site effluent treatment
+02 02 99,3,False,02,02 02,Wastes not otherwise specified
+02 03,2,False,02,02 03,"Wastes from fruit, vegetables, cereals, edible oils, cocoa, coffee, tea and tobacco preparation and processing; conserve production; yeast and yeast extract production, molasses preparation and fermentation"
+02 03 01,3,False,02,02 03,"Sludges from washing, cleaning, peeling, centrifuging and separation"
+02 03 02,3,False,02,02 03,Wastes from preserving agents
+02 03 03,3,False,02,02 03,Wastes from solvent extraction
+02 03 04,3,False,02,02 03,Materials unsuitable for consumption or processing
+02 03 05,3,False,02,02 03,Sludges from on-site effluent treatment
+02 03 99,3,False,02,02 03,Wastes not otherwise specified
+02 04,2,False,02,02 04,Wastes from sugar processing
+02 04 01,3,False,02,02 04,Soil from cleaning and washing beet
+02 04 02,3,False,02,02 04,Off-specification calcium carbonate
+02 04 03,3,False,02,02 04,Sludges from on-site effluent treatment
+02 04 99,3,False,02,02 04,Wastes not otherwise specified
+02 05,2,False,02,02 05,Wastes from the dairy products industry
+02 05 01,3,False,02,02 05,Materials unsuitable for consumption or processing
+02 05 02,3,False,02,02 05,Sludges from on-site effluent treatment
+02 05 99,3,False,02,02 05,Wastes not otherwise specified
+02 06,2,False,02,02 06,Wastes from the baking and confectionery industry
+02 06 01,3,False,02,02 06,Materials unsuitable for consumption or processing
+02 06 02,3,False,02,02 06,Wastes from preserving agents
+02 06 03,3,False,02,02 06,Sludges from on-site effluent treatment
+02 06 99,3,False,02,02 06,Wastes not otherwise specified
+02 07,2,False,02,02 07,"Wastes from the production of alcoholic and non-alcoholic beverages (except coffee, tea and cocoa)"
+02 07 01,3,False,02,02 07,"Wastes from washing, cleaning and mechanical reduction of raw materials"
+02 07 02,3,False,02,02 07,Wastes from spirits distillation
+02 07 03,3,False,02,02 07,Wastes from chemical treatment
+02 07 04,3,False,02,02 07,Materials unsuitable for consumption or processing
+02 07 05,3,False,02,02 07,Sludges from on-site effluent treatment
+02 07 99,3,False,02,02 07,Wastes not otherwise specified
+03,1,False,03,,"Wastes from wood processing and the production of panels and furniture, pulp, paper and cardboard"
+03 01,2,False,03,03 01,Wastes from wood processing and the production of panels and furniture
+03 01 01,3,False,03,03 01,Waste bark and cork
+03 01 04,3,True,03,03 01,"Sawdust, shavings, cuttings, wood, particle board and veneer containing hazardous substances"
+03 01 05,3,False,03,03 01,"Sawdust, shavings, cuttings, wood, particle board and veneer other than those mentioned in 03 01 04"
+03 01 99,3,False,03,03 01,Wastes not otherwise specified
+03 02,2,False,03,03 02,Wastes from wood preservation
+03 02 01,3,True,03,03 02,Non-halogenated organic wood preservatives
+03 02 02,3,True,03,03 02,Organochlorinated wood preservatives
+03 02 03,3,True,03,03 02,Organometallic wood preservatives
+03 02 04,3,True,03,03 02,Inorganic wood preservatives
+03 02 05,3,True,03,03 02,Other wood preservatives containing hazardous substances
+03 02 99,3,False,03,03 02,Wood preservatives not otherwise specified
+03 03,2,False,03,03 03,"Wastes from pulp, paper and cardboard production and processing"
+03 03 01,3,False,03,03 03,Waste bark and wood
+03 03 02,3,False,03,03 03,Green liquor sludge (from recovery of cooking liquor)
+03 03 05,3,False,03,03 03,De-inking sludges from paper recycling
+03 03 07,3,False,03,03 03,Mechanically separated rejects from pulping of waste paper and cardboard
+03 03 08,3,False,03,03 03,Wastes from sorting of paper and cardboard destined for recycling
+03 03 09,3,False,03,03 03,Lime mud waste
+03 03 10,3,False,03,03 03,"Fibre rejects, fibre-, filler- and coating-sludges from mechanical separation"
+03 03 11,3,False,03,03 03,Sludges from on-site effluent treatment other than those mentioned in 03 03 10
+03 03 99,3,False,03,03 03,Wastes not otherwise specified
+04,1,False,04,,"Wastes from the leather, fur and textile industries"
+04 01,2,False,04,04 01,Wastes from the leather and fur industry
+04 01 01,3,False,04,04 01,Fleshings and lime split wastes
+04 01 02,3,False,04,04 01,Liming waste
+04 01 03,3,True,04,04 01,Degreasing wastes containing solvents without a liquid phase
+04 01 04,3,False,04,04 01,Tanning liquor containing chromium
+04 01 05,3,False,04,04 01,Tanning liquor free of chromium
+04 01 06,3,False,04,04 01,"Sludges, in particular from on-site effluent treatment containing chromium"
+04 01 07,3,False,04,04 01,"Sludges, in particular from on-site effluent treatment free of chromium"
+04 01 08,3,False,04,04 01,"Waste tanned leather (blue sheetings, shavings, cuttings, buffing dust) containing chromium"
+04 01 09,3,False,04,04 01,Wastes from dressing and finishing
+04 01 99,3,False,04,04 01,Wastes not otherwise specified
+04 02,2,False,04,04 02,Wastes from the textile industry
+04 02 09,3,False,04,04 02,"Wastes from composite materials (impregnated textile, elastomer, plastomer)"
+04 02 10,3,False,04,04 02,"Organic matter from natural products (for example grease, wax)"
+04 02 14,3,True,04,04 02,Wastes from finishing containing organic solvents
+04 02 15,3,False,04,04 02,Wastes from finishing other than those mentioned in 04 02 14
+04 02 16,3,True,04,04 02,Dyestuffs and pigments containing hazardous substances
+04 02 17,3,False,04,04 02,Dyestuffs and pigments other than those mentioned in 04 02 16
+04 02 19,3,True,04,04 02,Sludges from on-site effluent treatment containing hazardous substances
+04 02 20,3,False,04,04 02,Sludges from on-site effluent treatment other than those mentioned in 04 02 19
+04 02 21,3,False,04,04 02,Wastes from unprocessed textile fibres
+04 02 22,3,False,04,04 02,Wastes from processed textile fibres
+04 02 99,3,False,04,04 02,Wastes not otherwise specified
+05,1,False,05,,"Wastes from petroleum refining, natural gas purification and pyrolytic treatment of coal"
+05 01,2,False,05,05 01,Wastes from petroleum refining
+05 01 02,3,True,05,05 01,Desalter sludges
+05 01 03,3,True,05,05 01,Tank bottom sludges
+05 01 04,3,True,05,05 01,Acid alkyl sludges
+05 01 05,3,True,05,05 01,Oil spills
+05 01 06,3,True,05,05 01,Oily sludges from maintenance operations of the plant or equipment
+05 01 07,3,True,05,05 01,Acid tars
+05 01 08,3,True,05,05 01,Other tars
+05 01 09,3,True,05,05 01,Sludges from on-site effluent treatment containing hazardous substances
+05 01 10,3,False,05,05 01,Sludges from on-site effluent treatment other than those mentioned in 05 01 09
+05 01 11,3,True,05,05 01,Wastes from cleaning of fuels with bases
+05 01 12,3,True,05,05 01,Oil containing acids
+05 01 13,3,False,05,05 01,Boiler feedwater sludges
+05 01 14,3,False,05,05 01,Wastes from cooling columns
+05 01 15,3,True,05,05 01,Spent filter clays
+05 01 16,3,False,05,05 01,Sulphur-containing wastes from petroleum desulphurisation
+05 01 17,3,False,05,05 01,Bitumen
+05 01 99,3,False,05,05 01,Wastes not otherwise specified
+05 06,2,False,05,05 06,Wastes from the pyrolytic treatment of coal
+05 06 01,3,True,05,05 06,Acid tars
+05 06 03,3,True,05,05 06,Other tars
+05 06 04,3,False,05,05 06,Waste from cooling columns
+05 06 99,3,False,05,05 06,Wastes not otherwise specified
+05 07,2,False,05,05 07,Wastes from natural gas purification and transportation
+05 07 01,3,True,05,05 07,Wastes containing mercury
+05 07 02,3,False,05,05 07,Wastes containing sulphur
+05 07 99,3,False,05,05 07,Wastes not otherwise specified
+06,1,False,06,,Wastes from inorganic chemical processes
+06 01,2,False,06,06 01,"Wastes from the manufacture, formulation, supply and use (MFSU) of acids"
+06 01 01,3,True,06,06 01,Sulphuric acid and sulphurous acid
+06 01 02,3,True,06,06 01,Hydrochloric acid
+06 01 03,3,True,06,06 01,Hydrofluoric acid
+06 01 04,3,True,06,06 01,Phosphoric and phosphorous acid
+06 01 05,3,True,06,06 01,Nitric acid and nitrous acid
+06 01 06,3,True,06,06 01,Other acids
+06 01 99,3,False,06,06 01,Wastes not otherwise specified
+06 02,2,False,06,06 02,Wastes from the MFSU of bases
+06 02 01,3,True,06,06 02,Calcium hydroxide
+06 02 03,3,True,06,06 02,Ammonium hydroxide
+06 02 04,3,True,06,06 02,Sodium and potassium hydroxide
+06 02 05,3,True,06,06 02,Other bases
+06 02 99,3,False,06,06 02,Wastes not otherwise specified
+06 03,2,False,06,06 03,Wastes from the MFSU of salts and their solutions and metallic oxides
+06 03 11,3,True,06,06 03,Solid salts and solutions containing cyanides
+06 03 13,3,True,06,06 03,Solid salts and solutions containing heavy metals
+06 03 14,3,False,06,06 03,Solid salts and solutions other than those mentioned in 06 03 11 and 06 03 13
+06 03 15,3,True,06,06 03,Metallic oxides containing heavy metals
+06 03 16,3,False,06,06 03,Metallic oxides other than those mentioned in 06 03 15
+06 03 99,3,False,06,06 03,Wastes not otherwise specified
+06 04,2,False,06,06 04,Metal-containing wastes other than those mentioned in 06 03
+06 04 03,3,True,06,06 04,Wastes containing arsenic
+06 04 04,3,True,06,06 04,Wastes containing mercury
+06 04 05,3,True,06,06 04,Wastes containing other heavy metals
+06 04 99,3,False,06,06 04,Wastes not otherwise specified
+06 05,2,False,06,06 05,Sludges from on-site effluent treatment
+06 05 02,3,True,06,06 05,Sludges from on-site effluent treatment containing hazardous substances
+06 05 03,3,False,06,06 05,Sludges from on-site effluent treatment other than those mentioned in 06 05 02
+06 06,2,False,06,06 06,"Wastes from the MFSU of sulphur chemicals, sulphur chemical processes and desulphurisation processes"
+06 06 02,3,True,06,06 06,Wastes containing hazardous sulphides
+06 06 03,3,False,06,06 06,Wastes containing sulphides other than those mentioned in 06 06 02
+06 06 99,3,False,06,06 06,Wastes not otherwise specified
+06 07,2,False,06,06 07,Wastes from the MFSU of halogens and halogen chemical processes
+06 07 01,3,True,06,06 07,Wastes containing asbestos from electrolysis
+06 07 02,3,True,06,06 07,Activated carbon from chlorine production
+06 07 03,3,True,06,06 07,Barium sulphate sludge containing mercury
+06 07 04,3,True,06,06 07,"Solutions and acids, for example contact acid"
+06 07 99,3,False,06,06 07,Wastes not otherwise specified
+06 08,2,False,06,06 08,Wastes from the MFSU of silicon and silicon derivatives
+06 08 02,3,True,06,06 08,Waste containing hazardous chlorosilanes
+06 08 99,3,False,06,06 08,Wastes not otherwise specified
+06 09,2,False,06,06 09,Wastes from the MSFU of phosphorous chemicals and phosphorous chemical processes
+06 09 02,3,False,06,06 09,Phosphorous slag
+06 09 03,3,True,06,06 09,Calcium-based reaction wastes containing or contaminated with hazardous substances
+06 09 04,3,False,06,06 09,Calcium-based reaction wastes other than those mentioned in 06 09 03
+06 09 99,3,False,06,06 09,Wastes not otherwise specified
+06 10,2,False,06,06 10,"Wastes from the MFSU of nitrogen chemicals, nitrogen chemical processes and fertiliser manufacture"
+06 10 02,3,True,06,06 10,Wastes containing hazardous substances
+06 10 99,3,False,06,06 10,Wastes not otherwise specified
+06 11,2,False,06,06 11,Wastes from the manufacture of inorganic pigments and opacificiers
+06 11 01,3,False,06,06 11,Calcium-based reaction wastes from titanium dioxide production
+06 11 99,3,False,06,06 11,Wastes not otherwise specified
+06 13,2,False,06,06 13,Wastes from inorganic chemical processes not otherwise specified
+06 13 01,3,True,06,06 13,"Inorganic plant protection products, wood-preserving agents and other biocides."
+06 13 02,3,True,06,06 13,Spent activated carbon (except 06 07 02)
+06 13 03,3,False,06,06 13,Carbon black
+06 13 04,3,True,06,06 13,Wastes from asbestos processing
+06 13 05,3,True,06,06 13,Soot
+06 13 99,3,False,06,06 13,Wastes not otherwise specified
+07,1,False,07,,Wastes from organic chemical processes
+07 01,2,False,07,07 01,"Wastes from the manufacture, formulation, supply and use (MFSU) of basic organic chemicals"
+07 01 01,3,True,07,07 01,Aqueous washing liquids and mother liquors
+07 01 03,3,True,07,07 01,"Organic halogenated solvents, washing liquids and mother liquors"
+07 01 04,3,True,07,07 01,"Other organic solvents, washing liquids and mother liquors"
+07 01 07,3,True,07,07 01,Halogenated still bottoms and reaction residues
+07 01 08,3,True,07,07 01,Other still bottoms and reaction residues
+07 01 09,3,True,07,07 01,Halogenated filter cakes and spent absorbents
+07 01 10,3,True,07,07 01,Other filter cakes and spent absorbents
+07 01 11,3,True,07,07 01,Sludges from on-site effluent treatment containing hazardous substances
+07 01 12,3,False,07,07 01,Sludges from on-site effluent treatment other than those mentioned in 07 01 11
+07 01 99,3,False,07,07 01,Wastes not otherwise specified
+07 02,2,False,07,07 02,"Wastes from the MFSU of plastics, synthetic rubber and man-made fibres"
+07 02 01,3,True,07,07 02,Aqueous washing liquids and mother liquors
+07 02 03,3,True,07,07 02,"Organic halogenated solvents, washing liquids and mother liquors"
+07 02 04,3,True,07,07 02,"Other organic solvents, washing liquids and mother liquors"
+07 02 07,3,True,07,07 02,Halogenated still bottoms and reaction residues
+07 02 08,3,True,07,07 02,Other still bottoms and reaction residues
+07 02 09,3,True,07,07 02,Halogenated filter cakes and spent absorbents
+07 02 10,3,True,07,07 02,Other filter cakes and spent absorbents
+07 02 11,3,True,07,07 02,Sludges from on-site effluent treatment containing hazardous substances
+07 02 12,3,False,07,07 02,Sludges from on-site effluent treatment other than those mentioned in 07 02 11
+07 02 13,3,False,07,07 02,Waste plastic
+07 02 14,3,True,07,07 02,Wastes from additives containing hazardous substances
+07 02 15,3,False,07,07 02,Wastes from additives other than those mentioned in 07 02 14
+07 02 16,3,True,07,07 02,Waste containing hazardous silicones
+07 02 17,3,False,07,07 02,Waste containing silicones other than those mentioned in 07 02 16
+07 02 99,3,False,07,07 02,Wastes not otherwise specified
+07 03,2,False,07,07 03,Wastes from the MFSU of organic dyes and pigments (except 06 11)
+07 03 01,3,True,07,07 03,Aqueous washing liquids and mother liquors
+07 03 03,3,True,07,07 03,"Organic halogenated solvents, washing liquids and mother liquors"
+07 03 04,3,True,07,07 03,"Other organic solvents, washing liquids and mother liquors"
+07 03 07,3,True,07,07 03,Halogenated still bottoms and reaction residues
+07 03 08,3,True,07,07 03,Other still bottoms and reaction residues
+07 03 09,3,True,07,07 03,Halogenated filter cakes and spent absorbents
+07 03 10,3,True,07,07 03,Other filter cakes and spent absorbents
+07 03 11,3,True,07,07 03,Sludges from on-site effluent treatment containing hazardous substances
+07 03 12,3,False,07,07 03,Sludges from on-site effluent treatment other than those mentioned in 07 03 11
+07 03 99,3,False,07,07 03,Wastes not otherwise specified
+07 04,2,False,07,07 04,"Wastes from the MFSU of organic plant protection products (except 02 01 08 and 02 01 09), wood preserving agents (except 03 02) and other biocides"
+07 04 01,3,True,07,07 04,Aqueous washing liquids and mother liquors
+07 04 03,3,True,07,07 04,"Organic halogenated solvents, washing liquids and mother liquors"
+07 04 04,3,True,07,07 04,"Other organic solvents, washing liquids and mother liquors"
+07 04 07,3,True,07,07 04,Halogenated still bottoms and reaction residues
+07 04 08,3,True,07,07 04,Other still bottoms and reaction residues
+07 04 09,3,True,07,07 04,Halogenated filter cakes and spent absorbents
+07 04 10,3,True,07,07 04,Other filter cakes and spent absorbents
+07 04 11,3,True,07,07 04,Sludges from on-site effluent treatment containing hazardous substances
+07 04 12,3,False,07,07 04,Sludges from on-site effluent treatment other than those mentioned in 07 04 11
+07 04 13,3,True,07,07 04,Solid wastes containing hazardous substances
+07 04 99,3,False,07,07 04,Wastes not otherwise specified
+07 05,2,False,07,07 05,Wastes from the MFSU of pharmaceuticals
+07 05 01,3,True,07,07 05,Aqueous washing liquids and mother liquors
+07 05 03,3,True,07,07 05,"Organic halogenated solvents, washing liquids and mother liquors"
+07 05 04,3,True,07,07 05,"Other organic solvents, washing liquids and mother liquors"
+07 05 07,3,True,07,07 05,Halogenated still bottoms and reaction residues
+07 05 08,3,True,07,07 05,Other still bottoms and reaction residues
+07 05 09,3,True,07,07 05,Halogenated filter cakes and spent absorbents
+07 05 10,3,True,07,07 05,Other filter cakes and spent absorbents
+07 05 11,3,True,07,07 05,Sludges from on-site effluent treatment containing hazardous substances
+07 05 12,3,False,07,07 05,Sludges from on-site effluent treatment other than those mentioned in 07 05 11
+07 05 13,3,True,07,07 05,Solid wastes containing hazardous substances
+07 05 14,3,False,07,07 05,Solid wastes other than those mentioned in 07 05 13
+07 05 99,3,False,07,07 05,Wastes not otherwise specified
+07 06,2,False,07,07 06,"Wastes from the MFSU of fats, grease, soaps, detergents, disinfectants and cosmetics"
+07 06 01,3,True,07,07 06,Aqueous washing liquids and mother liquors
+07 06 03,3,True,07,07 06,"Organic halogenated solvents, washing liquids and mother liquors"
+07 06 04,3,True,07,07 06,"Other organic solvents, washing liquids and mother liquors"
+07 06 07,3,True,07,07 06,Halogenated still bottoms and reaction residues
+07 06 08,3,True,07,07 06,Other still bottoms and reaction residues
+07 06 09,3,True,07,07 06,Halogenated filter cakes and spent absorbents
+07 06 10,3,True,07,07 06,Other filter cakes and spent absorbents
+07 06 11,3,True,07,07 06,Sludges from on-site effluent treatment containing hazardous substances
+07 06 12,3,False,07,07 06,Sludges from on-site effluent treatment other than those mentioned in 07 06 11
+07 06 99,3,False,07,07 06,Wastes not otherwise specified
+07 07,2,False,07,07 07,Wastes from the MFSU of fine chemicals and chemical products not otherwise specified
+07 07 01,3,True,07,07 07,Aqueous washing liquids and mother liquors
+07 07 03,3,True,07,07 07,"Organic halogenated solvents, washing liquids and mother liquors"
+07 07 04,3,True,07,07 07,"Other organic solvents, washing liquids and mother liquors"
+07 07 07,3,True,07,07 07,Halogenated still bottoms and reaction residues
+07 07 08,3,True,07,07 07,Other still bottoms and reaction residues
+07 07 09,3,True,07,07 07,Halogenated filter cakes and spent absorbents
+07 07 10,3,True,07,07 07,Other filter cakes and spent absorbents
+07 07 11,3,True,07,07 07,Sludges from on-site effluent treatment containing hazardous substances
+07 07 12,3,False,07,07 07,Sludges from on-site effluent treatment other than those mentioned in 07 07 11
+07 07 99,3,False,07,07 07,Wastes not otherwise specified
+08,1,False,08,,"Wastes from the manufacture, formulation, supply and use (MFSU) of coatings (paints, varnishes and vitreous enamels), adhesives, sealants and printing inks"
+08 01,2,False,08,08 01,Wastes from MFSU and removal of paint and varnish
+08 01 11,3,True,08,08 01,Waste paint and varnish containing organic solvents or other hazardous substances
+08 01 12,3,False,08,08 01,Waste paint and varnish other than those mentioned in 08 01 11
+08 01 13,3,True,08,08 01,Sludges from paint or varnish containing organic solvents or other hazardous substances
+08 01 14,3,False,08,08 01,Sludges from paint or varnish other than those mentioned in 08 01 13
+08 01 15,3,True,08,08 01,Aqueous sludges containing paint or varnish containing organic solvents or other hazardous substances
+08 01 16,3,False,08,08 01,Aqueous sludges containing paint or varnish other than those mentioned in 08 01 15
+08 01 17,3,True,08,08 01,Wastes from paint or varnish removal containing organic solvents or other hazardous substances
+08 01 18,3,False,08,08 01,Wastes from paint or varnish removal other than those mentioned in 08 01 17
+08 01 19,3,True,08,08 01,Aqueous suspensions containing paint or varnish containing organic solvents or other hazardous substances
+08 01 20,3,False,08,08 01,Aqueous suspensions containing paint or varnish other than those mentioned in 08 01 19
+08 01 21,3,True,08,08 01,Waste paint or varnish remover
+08 01 99,3,False,08,08 01,Wastes not otherwise specified
+08 02,2,False,08,08 02,Wastes from MFSU of other coatings (including ceramic materials)
+08 02 01,3,False,08,08 02,Waste coating powders
+08 02 02,3,False,08,08 02,Aqueous sludges containing ceramic materials
+08 02 03,3,False,08,08 02,Aqueous suspensions containing ceramic materials
+08 02 99,3,False,08,08 02,Wastes not otherwise specified
+08 03,2,False,08,08 03,Wastes from MFSU of printing inks
+08 03 07,3,False,08,08 03,Aqueous sludges containing ink
+08 03 08,3,False,08,08 03,Aqueous liquid waste containing ink
+08 03 12,3,True,08,08 03,Waste ink containing hazardous substances
+08 03 13,3,False,08,08 03,Waste ink other than those mentioned in 08 03 12
+08 03 14,3,True,08,08 03,Ink sludges containing hazardous substances
+08 03 15,3,False,08,08 03,Ink sludges other than those mentioned in 08 03 14
+08 03 16,3,True,08,08 03,Waste etching solutions
+08 03 17,3,True,08,08 03,Waste printing toner containing hazardous substances
+08 03 18,3,False,08,08 03,Waste printing toner other than those mentioned in 08 03 17
+08 03 19,3,True,08,08 03,Disperse oil
+08 03 99,3,False,08,08 03,Wastes not otherwise specified
+08 04,2,False,08,08 04,Wastes from MFSU of adhesives and sealants (including waterproofing products)
+08 04 09,3,True,08,08 04,Waste adhesives and sealants containing organic solvents or other hazardous substances
+08 04 10,3,False,08,08 04,Waste adhesives and sealants other than those mentioned in 08 04 09
+08 04 11,3,True,08,08 04,Adhesive and sealant sludges containing organic solvents or other hazardous substances
+08 04 12,3,False,08,08 04,Adhesive and sealant sludges other than those mentioned in 08 04 11
+08 04 13,3,True,08,08 04,Aqueous sludges containing adhesives or sealants containing organic solvents or other hazardous substances
+08 04 14,3,False,08,08 04,Aqueous sludges containing adhesives or sealants other than those mentioned in 08 04 13
+08 04 15,3,True,08,08 04,Aqueous liquid waste containing adhesives or sealants containing organic solvents or other hazardous substances
+08 04 16,3,False,08,08 04,Aqueous liquid waste containing adhesives or sealants other than those mentioned in 08 04 15
+08 04 17,3,True,08,08 04,Rosin oil
+08 04 99,3,False,08,08 04,Wastes not otherwise specified
+08 05,2,False,08,08 05,Wastes not otherwise specified in 08
+08 05 01,3,True,08,08 05,Waste isocyanates
+09,1,False,09,,Wastes from the photographic industry
+09 01,2,False,09,09 01,Wastes from the photographic industry
+09 01 01,3,True,09,09 01,Water-based developer and activator solutions
+09 01 02,3,True,09,09 01,Water-based offset plate developer solutions
+09 01 03,3,True,09,09 01,Solvent-based developer solutions
+09 01 04,3,True,09,09 01,Fixer solutions
+09 01 05,3,True,09,09 01,Bleach solutions and bleach fixer solutions
+09 01 06,3,True,09,09 01,Wastes containing silver from on-site treatment of photographic wastes
+09 01 07,3,False,09,09 01,Photographic film and paper containing silver or silver compounds
+09 01 08,3,False,09,09 01,Photographic film and paper free of silver or silver compounds
+09 01 10,3,False,09,09 01,Single-use cameras without batteries
+09 01 11,3,True,09,09 01,"Single-use cameras containing batteries included in 16 06 01, 16 06 02 or 16 06 03"
+09 01 12,3,False,09,09 01,Single-use cameras containing batteries other than those mentioned in 09 01 11
+09 01 13,3,True,09,09 01,Aqueous liquid waste from on-site reclamation of silver other than those mentioned in 09 01 06
+09 01 99,3,False,09,09 01,Wastes not otherwise specified
+10,1,False,10,,Wastes from thermal processes
+10 01,2,False,10,10 01,Wastes from power stations and other combustion plants (except 19)
+10 01 01,3,False,10,10 01,"Bottom ash, slag and boiler dust (excluding boiler dust mentioned in 10 01 04)"
+10 01 02,3,False,10,10 01,Coal fly ash
+10 01 03,3,False,10,10 01,Fly ash from peat and untreated wood
+10 01 04,3,True,10,10 01,Oil fly ash and boiler dust
+10 01 05,3,False,10,10 01,Calcium-based reaction wastes from flue-gas desulphurisation in solid form
+10 01 07,3,False,10,10 01,Calcium-based reaction wastes from flue-gas desulphurisation in sludge form
+10 01 09,3,True,10,10 01,Sulphuric acid
+10 01 13,3,True,10,10 01,Fly ash from emulsified hydrocarbons used as fuel
+10 01 14,3,True,10,10 01,"Bottom ash, slag and boiler dust from co-incineration containing hazardous substances"
+10 01 15,3,False,10,10 01,"Bottom ash, slag and boiler dust from co-incineration other than those mentioned in 10 01 14"
+10 01 16,3,True,10,10 01,Fly ash from co-incineration containing hazardous substances
+10 01 17,3,False,10,10 01,Fly ash from co-incineration other than those mentioned in 10 01 16
+10 01 18,3,True,10,10 01,Wastes from gas cleaning containing hazardous substances
+10 01 19,3,False,10,10 01,"Wastes from gas cleaning other than those mentioned in 10 01 05, 10 01 07 and 10 01 18"
+10 01 20,3,True,10,10 01,Sludges from on-site effluent treatment containing hazardous substances
+10 01 21,3,False,10,10 01,Sludges from on-site effluent treatment other than those mentioned in 10 01 20
+10 01 22,3,True,10,10 01,Aqueous sludges from boiler cleansing containing hazardous substances
+10 01 23,3,False,10,10 01,Aqueous sludges from boiler cleansing other than those mentioned in 10 01 22
+10 01 24,3,False,10,10 01,Sands from fluidised beds
+10 01 25,3,False,10,10 01,Wastes from fuel storage and preparation of coal-fired power plants
+10 01 26,3,False,10,10 01,Wastes from cooling-water treatment
+10 01 99,3,False,10,10 01,Wastes not otherwise specified
+10 02,2,False,10,10 02,Wastes from the iron and steel industry
+10 02 01,3,False,10,10 02,Wastes from the processing of slag
+10 02 02,3,False,10,10 02,Unprocessed slag
+10 02 07,3,True,10,10 02,Solid wastes from gas treatment containing hazardous substances
+10 02 08,3,False,10,10 02,Solid wastes from gas treatment other than those mentioned in 10 02 07
+10 02 10,3,False,10,10 02,Mill scales
+10 02 11,3,True,10,10 02,Wastes from cooling-water treatment containing oil
+10 02 12,3,False,10,10 02,Wastes from cooling-water treatment other than those mentioned in 10 02 11
+10 02 13,3,True,10,10 02,Sludges and filter cakes from gas treatment containing hazardous substances
+10 02 14,3,False,10,10 02,Sludges and filter cakes from gas treatment other than those mentioned in 10 02 13
+10 02 15,3,False,10,10 02,Other sludges and filter cakes
+10 02 99,3,False,10,10 02,Wastes not otherwise specified
+10 03,2,False,10,10 03,Wastes from aluminium thermal metallurgy
+10 03 02,3,False,10,10 03,Anode scraps
+10 03 04,3,True,10,10 03,Primary production slags
+10 03 05,3,False,10,10 03,Waste alumina
+10 03 08,3,True,10,10 03,Salt slags from secondary production
+10 03 09,3,True,10,10 03,Black drosses from secondary production
+10 03 15,3,True,10,10 03,"Skimmings that are flammable or emit, upon contact with water, flammable gases in hazardous quantities"
+10 03 16,3,False,10,10 03,Skimmings other than those mentioned in 10 03 15
+10 03 17,3,True,10,10 03,Tar-containing wastes from anode manufacture
+10 03 18,3,False,10,10 03,Carbon-containing wastes from anode manufacture other than those mentioned in 10 03 17
+10 03 19,3,True,10,10 03,Flue-gas dust containing hazardous substances
+10 03 20,3,False,10,10 03,Flue-gas dust other than those mentioned in 10 03 19
+10 03 21,3,True,10,10 03,Other particulates and dust (including ball-mill dust) containing hazardous substances
+10 03 22,3,False,10,10 03,Other particulates and dust (including ball-mill dust) other than those mentioned in 10 03 21
+10 03 23,3,True,10,10 03,Solid wastes from gas treatment containing hazardous substances
+10 03 24,3,False,10,10 03,Solid wastes from gas treatment other than those mentioned in 10 03 23
+10 03 25,3,True,10,10 03,Sludges and filter cakes from gas treatment containing hazardous substances
+10 03 26,3,False,10,10 03,Sludges and filter cakes from gas treatment other than those mentioned in 10 03 25
+10 03 27,3,True,10,10 03,Wastes from cooling-water treatment containing oil
+10 03 28,3,False,10,10 03,Wastes from cooling-water treatment other than those mentioned in 10 03 27
+10 03 29,3,True,10,10 03,Wastes from treatment of salt slags and black drosses containing hazardous substances
+10 03 30,3,False,10,10 03,Wastes from treatment of salt slags and black drosses other than those mentioned in 10 03 29
+10 03 99,3,False,10,10 03,Wastes not otherwise specified
+10 04,2,False,10,10 04,Wastes from lead thermal metallurgy
+10 04 01,3,True,10,10 04,Slags from primary and secondary production
+10 04 02,3,True,10,10 04,Dross and skimmings from primary and secondary production
+10 04 03,3,True,10,10 04,Calcium arsenate
+10 04 04,3,True,10,10 04,Flue-gas dust
+10 04 05,3,True,10,10 04,Other particulates and dust
+10 04 06,3,True,10,10 04,Solid wastes from gas treatment
+10 04 07,3,True,10,10 04,Sludges and filter cakes from gas treatment
+10 04 09,3,True,10,10 04,Wastes from cooling-water treatment containing oil
+10 04 10,3,False,10,10 04,Wastes from cooling-water treatment other than those mentioned in 10 04 09
+10 04 99,3,False,10,10 04,Wastes not otherwise specified
+10 05,2,False,10,10 05,Wastes from zinc thermal metallurgy
+10 05 01,3,False,10,10 05,Slags from primary and secondary production
+10 05 03,3,True,10,10 05,Flue-gas dust
+10 05 04,3,False,10,10 05,Other particulates and dust
+10 05 05,3,True,10,10 05,Solid waste from gas treatment
+10 05 06,3,True,10,10 05,Sludges and filter cakes from gas treatment
+10 05 08,3,True,10,10 05,Wastes from cooling-water treatment containing oil
+10 05 09,3,False,10,10 05,Wastes from cooling-water treatment other than those mentioned in 10 05 08
+10 05 10,3,True,10,10 05,"Dross and skimmings that are flammable or emit, upon contact with water, flammable gases in hazardous quantities"
+10 05 11,3,False,10,10 05,Dross and skimmings other than those mentioned in 10 05 10
+10 05 99,3,False,10,10 05,Wastes not otherwise specified
+10 06,2,False,10,10 06,Wastes from copper thermal metallurgy
+10 06 01,3,False,10,10 06,Slags from primary and secondary production
+10 06 02,3,False,10,10 06,Dross and skimmings from primary and secondary production
+10 06 03,3,True,10,10 06,Flue-gas dust
+10 06 04,3,False,10,10 06,Other particulates and dust
+10 06 06,3,True,10,10 06,Solid wastes from gas treatment
+10 06 07,3,True,10,10 06,Sludges and filter cakes from gas treatment
+10 06 09,3,True,10,10 06,Wastes from cooling-water treatment containing oil
+10 06 10,3,False,10,10 06,Wastes from cooling-water treatment other than those mentioned in 10 06 09
+10 06 99,3,False,10,10 06,Wastes not otherwise specified
+10 07,2,False,10,10 07,"Wastes from silver, gold and platinum thermal metallurgy"
+10 07 01,3,False,10,10 07,Slags from primary and secondary production
+10 07 02,3,False,10,10 07,Dross and skimmings from primary and secondary production
+10 07 03,3,False,10,10 07,Solid wastes from gas treatment
+10 07 04,3,False,10,10 07,Other particulates and dust
+10 07 05,3,False,10,10 07,Sludges and filter cakes from gas treatment
+10 07 07,3,True,10,10 07,Wastes from cooling-water treatment containing oil
+10 07 08,3,False,10,10 07,Wastes from cooling-water treatment other than those mentioned in 10 07 07
+10 07 99,3,False,10,10 07,Wastes not otherwise specified
+10 08,2,False,10,10 08,Wastes from other non-ferrous thermal metallurgy
+10 08 04,3,False,10,10 08,Particulates and dust
+10 08 08,3,True,10,10 08,Salt slag from primary and secondary production
+10 08 09,3,False,10,10 08,Other slags
+10 08 10,3,True,10,10 08,"Dross and skimmings that are flammable or emit, upon contact with water, flammable gases in hazardous quantities"
+10 08 11,3,False,10,10 08,Dross and skimmings other than those mentioned in 10 08 10
+10 08 12,3,True,10,10 08,Tar-containing wastes from anode manufacture
+10 08 13,3,False,10,10 08,Carbon-containing wastes from anode manufacture other than those mentioned in 10 08 12
+10 08 14,3,False,10,10 08,Anode scrap
+10 08 15,3,True,10,10 08,Flue-gas dust containing hazardous substances
+10 08 16,3,False,10,10 08,Flue-gas dust other than those mentioned in 10 08 15
+10 08 17,3,True,10,10 08,Sludges and filter cakes from flue-gas treatment containing hazardous substances
+10 08 18,3,False,10,10 08,Sludges and filter cakes from flue-gas treatment other than those mentioned in 10 08 17
+10 08 19,3,True,10,10 08,Wastes from cooling-water treatment containing oil
+10 08 20,3,False,10,10 08,Wastes from cooling-water treatment other than those mentioned in 10 08 19
+10 08 99,3,False,10,10 08,Wastes not otherwise specified
+10 09,2,False,10,10 09,Wastes from casting of ferrous pieces
+10 09 03,3,False,10,10 09,Furnace slag
+10 09 05,3,True,10,10 09,Casting cores and moulds which have not undergone pouring containing hazardous substances
+10 09 06,3,False,10,10 09,Casting cores and moulds which have not undergone pouring other than those mentioned in 10 09 05
+10 09 07,3,True,10,10 09,Casting cores and moulds which have undergone pouring containing hazardous substances
+10 09 08,3,False,10,10 09,Casting cores and moulds which have undergone pouring other than those mentioned in 10 09 07
+10 09 09,3,True,10,10 09,Flue-gas dust containing hazardous substances
+10 09 10,3,False,10,10 09,Flue-gas dust other than those mentioned in 10 09 09
+10 09 11,3,True,10,10 09,Other particulates containing hazardous substances
+10 09 12,3,False,10,10 09,Other particulates other than those mentioned in 10 09 11
+10 09 13,3,True,10,10 09,Waste binders containing hazardous substances
+10 09 14,3,False,10,10 09,Waste binders other than those mentioned in 10 09 13
+10 09 15,3,True,10,10 09,Waste crack-indicating agent containing hazardous substances
+10 09 16,3,False,10,10 09,Waste crack-indicating agent other than those mentioned in 10 09 15
+10 09 99,3,False,10,10 09,Wastes not otherwise specified
+10 10,2,False,10,10 10,Wastes from casting of non-ferrous pieces
+10 10 03,3,False,10,10 10,Furnace slag
+10 10 05,3,True,10,10 10,"Casting cores and moulds which have not undergone pouring, containing hazardous substances"
+10 10 06,3,False,10,10 10,"Casting cores and moulds which have not undergone pouring, other than those mentioned in 10 10 05"
+10 10 07,3,True,10,10 10,"Casting cores and moulds which have undergone pouring, containing hazardous substances"
+10 10 08,3,False,10,10 10,"Casting cores and moulds which have undergone pouring, other than those mentioned in 10 10 07"
+10 10 09,3,True,10,10 10,Flue-gas dust containing hazardous substances
+10 10 10,3,False,10,10 10,Flue-gas dust other than those mentioned in 10 10 09
+10 10 11,3,True,10,10 10,Other particulates containing hazardous substances
+10 10 12,3,False,10,10 10,Other particulates other than those mentioned in 10 10 11
+10 10 13,3,True,10,10 10,Waste binders containing hazardous substances
+10 10 14,3,False,10,10 10,Waste binders other than those mentioned in 10 10 13
+10 10 15,3,True,10,10 10,Waste crack-indicating agent containing hazardous substances
+10 10 16,3,False,10,10 10,Waste crack-indicating agent other than those mentioned in 10 10 15
+10 10 99,3,False,10,10 10,Wastes not otherwise specified
+10 11,2,False,10,10 11,Wastes from manufacture of glass and glass products
+10 11 03,3,False,10,10 11,Waste glass-based fibrous materials
+10 11 05,3,False,10,10 11,Particulates and dust
+10 11 09,3,True,10,10 11,"Waste preparation mixture before thermal processing, containing hazardous substances"
+10 11 10,3,False,10,10 11,"Waste preparation mixture before thermal processing, other than those mentioned in 10 11 09"
+10 11 11,3,True,10,10 11,Waste glass in small particles and glass powder containing heavy metals (for example from cathode ray tubes)
+10 11 12,3,False,10,10 11,Waste glass other than those mentioned in 10 11 11
+10 11 13,3,True,10,10 11,Glass-polishing and -grinding sludge containing hazardous substances
+10 11 14,3,False,10,10 11,Glass-polishing and -grinding sludge other than those mentioned in 10 11 13
+10 11 15,3,True,10,10 11,Solid wastes from flue-gas treatment containing hazardous substances
+10 11 16,3,False,10,10 11,Solid wastes from flue-gas treatment other than those mentioned in 10 11 15
+10 11 17,3,True,10,10 11,Sludges and filter cakes from flue-gas treatment containing hazardous substances
+10 11 18,3,False,10,10 11,Sludges and filter cakes from flue-gas treatment other than those mentioned in 10 11 17
+10 11 19,3,True,10,10 11,Solid wastes from on-site effluent treatment containing hazardous substances
+10 11 20,3,False,10,10 11,Solid wastes from on-site effluent treatment other than those mentioned in 10 11 19
+10 11 99,3,False,10,10 11,Wastes not otherwise specified
+10 12,2,False,10,10 12,"Wastes from manufacture of ceramic goods, bricks, tiles and construction products"
+10 12 01,3,False,10,10 12,Waste preparation mixture before thermal processing
+10 12 03,3,False,10,10 12,Particulates and dust
+10 12 05,3,False,10,10 12,Sludges and filter cakes from gas treatment
+10 12 06,3,False,10,10 12,Discarded moulds
+10 12 08,3,False,10,10 12,"Waste ceramics, bricks, tiles and construction products (after thermal processing)"
+10 12 09,3,True,10,10 12,Solid wastes from gas treatment containing hazardous substances
+10 12 10,3,False,10,10 12,Solid wastes from gas treatment other than those mentioned in 10 12 09
+10 12 11,3,True,10,10 12,Wastes from glazing containing heavy metals
+10 12 12,3,False,10,10 12,Wastes from glazing other than those mentioned in 10 12 11
+10 12 13,3,False,10,10 12,Sludge from on-site effluent treatment
+10 12 99,3,False,10,10 12,Wastes not otherwise specified
+10 13,2,False,10,10 13,"Wastes from manufacture of cement, lime and plaster and articles and products made from them"
+10 13 01,3,False,10,10 13,Waste preparation mixture before thermal processing
+10 13 04,3,False,10,10 13,Wastes from calcination and hydration of lime
+10 13 06,3,False,10,10 13,Particulates and dust (except 10 13 12 and 10 13 13)
+10 13 07,3,False,10,10 13,Sludges and filter cakes from gas treatment
+10 13 09,3,True,10,10 13,Wastes from asbestos-cement manufacture containing asbestos
+10 13 10,3,False,10,10 13,Wastes from asbestos-cement manufacture other than those mentioned in 10 13 09
+10 13 11,3,False,10,10 13,Wastes from cement-based composite materials other than those mentioned in 10 13 09 and 10 13 10
+10 13 12,3,True,10,10 13,Solid wastes from gas treatment containing hazardous substances
+10 13 13,3,False,10,10 13,Solid wastes from gas treatment other than those mentioned in 10 13 12
+10 13 14,3,False,10,10 13,Waste concrete and concrete sludge
+10 13 99,3,False,10,10 13,Wastes not otherwise specified
+10 14,2,False,10,10 14,Waste from crematoria
+10 14 01,3,True,10,10 14,Waste from gas cleaning containing mercury
+11,1,False,11,,Wastes from chemical surface treatment and coating of metals and other materials; non-ferrous hydro-metallurgy
+11 01,2,False,11,11 01,"Wastes from chemical surface treatment and coating of metals and other materials (for example galvanic processes, zinc coating processes, pickling processes, etching, phosphating, alkaline degreasing, anodising)"
+11 01 05,3,True,11,11 01,Pickling acids
+11 01 06,3,True,11,11 01,Acids not otherwise specified
+11 01 07,3,True,11,11 01,Pickling bases
+11 01 08,3,True,11,11 01,Phosphatising sludges
+11 01 09,3,True,11,11 01,Sludges and filter cakes containing hazardous substances
+11 01 10,3,False,11,11 01,Sludges and filter cakes other than those mentioned in 11 01 09
+11 01 11,3,True,11,11 01,Aqueous rinsing liquids containing hazardous substances
+11 01 12,3,False,11,11 01,Aqueous rinsing liquids other than those mentioned in 11 01 11
+11 01 13,3,True,11,11 01,Degreasing wastes containing hazardous substances
+11 01 14,3,False,11,11 01,Degreasing wastes other than those mentioned in 11 01 13
+11 01 15,3,True,11,11 01,Eluate and sludges from membrane systems or ion exchange systems containing hazardous substances
+11 01 16,3,True,11,11 01,Saturated or spent ion exchange resins
+11 01 98,3,True,11,11 01,Other wastes containing hazardous substances
+11 01 99,3,False,11,11 01,Wastes not otherwise specified
+11 02,2,False,11,11 02,Wastes from non-ferrous hydrometallurgical processes
+11 02 02,3,True,11,11 02,"Sludges from zinc hydrometallurgy (including jarosite, goethite)"
+11 02 03,3,False,11,11 02,Wastes from the production of anodes for aqueous electrolytical processes
+11 02 05,3,True,11,11 02,Wastes from copper hydrometallurgical processes containing hazardous substances
+11 02 06,3,False,11,11 02,Wastes from copper hydrometallurgical processes other than those mentioned in 11 02 05
+11 02 07,3,True,11,11 02,Other wastes containing hazardous substances
+11 02 99,3,False,11,11 02,Wastes not otherwise specified
+11 03,2,False,11,11 03,Sludges and solids from tempering processes
+11 03 01,3,True,11,11 03,Wastes containing cyanide
+11 03 02,3,True,11,11 03,Other wastes
+11 05,2,False,11,11 05,Wastes from hot galvanising processes
+11 05 01,3,False,11,11 05,Hard zinc
+11 05 02,3,False,11,11 05,Zinc ash
+11 05 03,3,True,11,11 05,Solid wastes from gas treatment
+11 05 04,3,True,11,11 05,Spent flux
+11 05 99,3,False,11,11 05,Wastes not otherwise specified
+12,1,False,12,,Wastes from shaping and physical and mechanical surface treatment of metals and plastics
+12 01,2,False,12,12 01,Wastes from shaping and physical and mechanical surface treatment of metals and plastics
+12 01 01,3,False,12,12 01,Ferrous metal filings and turnings
+12 01 02,3,False,12,12 01,Ferrous metal dust and particles
+12 01 03,3,False,12,12 01,Non-ferrous metal filings and turnings
+12 01 04,3,False,12,12 01,Non-ferrous metal dust and particles
+12 01 05,3,False,12,12 01,Plastics shavings and turnings
+12 01 06,3,True,12,12 01,Mineral-based machining oils containing halogens (except emulsions and solutions)
+12 01 07,3,True,12,12 01,Mineral-based machining oils free of halogens (except emulsions and solutions)
+12 01 08,3,True,12,12 01,Machining emulsions and solutions containing halogens
+12 01 09,3,True,12,12 01,Machining emulsions and solutions free of halogens
+12 01 10,3,True,12,12 01,Synthetic machining oils
+12 01 12,3,True,12,12 01,Spent waxes and fats
+12 01 13,3,False,12,12 01,Welding wastes
+12 01 14,3,True,12,12 01,Machining sludges containing hazardous substances
+12 01 15,3,False,12,12 01,Machining sludges other than those mentioned in 12 01 14
+12 01 16,3,True,12,12 01,Waste blasting material containing hazardous substances
+12 01 17,3,False,12,12 01,Waste blasting material other than those mentioned in 12 01 16
+12 01 18,3,True,12,12 01,"Metal sludge (grinding, honing and lapping sludge) containing oil"
+12 01 19,3,True,12,12 01,Readily biodegradable machining oil
+12 01 20,3,True,12,12 01,Spent grinding bodies and grinding materials containing hazardous substances
+12 01 21,3,False,12,12 01,Spent grinding bodies and grinding materials other than those mentioned in 12 01 20
+12 01 99,3,False,12,12 01,Wastes not otherwise specified
+12 03,2,False,12,12 03,Wastes from water and steam degreasing processes (except 11)
+12 03 01,3,True,12,12 03,Aqueous washing liquids
+12 03 02,3,True,12,12 03,Steam degreasing wastes
+13,1,False,13,,"Oil wastes and wastes of liquid fuels (except edible oils, and those in chapters 05, 12 and 19)"
+13 01,2,False,13,13 01,Waste hydraulic oils
+13 01 01,3,True,13,13 01,"Hydraulic oils, containing PCBs"
+13 01 04,3,True,13,13 01,Chlorinated emulsions
+13 01 05,3,True,13,13 01,Non-chlorinated emulsions
+13 01 09,3,True,13,13 01,Mineral-based chlorinated hydraulic oils
+13 01 10,3,True,13,13 01,Mineral based non-chlorinated hydraulic oils
+13 01 11,3,True,13,13 01,Synthetic hydraulic oils
+13 01 12,3,True,13,13 01,Readily biodegradable hydraulic oils
+13 01 13,3,True,13,13 01,Other hydraulic oils
+13 02,2,False,13,13 02,"Waste engine, gear and lubricating oils"
+13 02 04,3,True,13,13 02,"Mineral-based chlorinated engine, gear and lubricating oils"
+13 02 05,3,True,13,13 02,"Mineral-based non-chlorinated engine, gear and lubricating oils"
+13 02 06,3,True,13,13 02,"Synthetic engine, gear and lubricating oils"
+13 02 07,3,True,13,13 02,"Readily biodegradable engine, gear and lubricating oils"
+13 02 08,3,True,13,13 02,"Other engine, gear and lubricating oils"
+13 03,2,False,13,13 03,Waste insulating and heat transmission oils
+13 03 01,3,True,13,13 03,Insulating or heat transmission oils containing PCBs
+13 03 06,3,True,13,13 03,Mineral-based chlorinated insulating and heat transmission oils other than those mentioned in 13 03 01
+13 03 07,3,True,13,13 03,Mineral-based non-chlorinated insulating and heat transmission oils
+13 03 08,3,True,13,13 03,Synthetic insulating and heat transmission oils
+13 03 09,3,True,13,13 03,Readily biodegradable insulating and heat transmission oils
+13 03 10,3,True,13,13 03,Other insulating and heat transmission oils
+13 04,2,False,13,13 04,Bilge oils
+13 04 01,3,True,13,13 04,Bilge oils from inland navigation
+13 04 02,3,True,13,13 04,Bilge oils from jetty sewers
+13 04 03,3,True,13,13 04,Bilge oils from other navigation
+13 05,2,False,13,13 05,Oil/water separator contents
+13 05 01,3,True,13,13 05,Solids from grit chambers and oil/water separators
+13 05 02,3,True,13,13 05,Sludges from oil/water separators
+13 05 03,3,True,13,13 05,Interceptor sludges
+13 05 06,3,True,13,13 05,Oil from oil/water separators
+13 05 07,3,True,13,13 05,Oily water from oil/water separators
+13 05 08,3,True,13,13 05,Mixtures of wastes from grit chambers and oil/water separators
+13 07,2,False,13,13 07,Wastes of liquid fuels
+13 07 01,3,True,13,13 07,Fuel oil and diesel
+13 07 02,3,True,13,13 07,Petrol
+13 07 03,3,True,13,13 07,Other fuels (including mixtures)
+13 08,2,False,13,13 08,Oil wastes not otherwise specified
+13 08 01,3,True,13,13 08,Desalter sludges or emulsions
+13 08 02,3,True,13,13 08,Other emulsions
+13 08 99,3,True,13,13 08,Wastes not otherwise specified
+14,1,False,14,,"Waste organic solvents, refrigerants and propellants (except 07 and 08)"
+14 06,2,False,14,14 06,"Waste organic solvents, refrigerants and foam/aerosol propellants"
+14 06 01,3,True,14,14 06,"Chlorofluorocarbons, HCFC, HFC"
+14 06 02,3,True,14,14 06,Other halogenated solvents and solvent mixtures
+14 06 03,3,True,14,14 06,Other solvents and solvent mixtures
+14 06 04,3,True,14,14 06,Sludges or solid wastes containing halogenated solvents
+14 06 05,3,True,14,14 06,Sludges or solid wastes containing other solvents
+15,1,False,15,,"Waste packaging; absorbents, wiping cloths, filter materials and protective clothing not otherwise specified"
+15 01,2,False,15,15 01,Packaging (including separately collected municipal packaging waste)
+15 01 01,3,False,15,15 01,Paper and cardboard packaging
+15 01 02,3,False,15,15 01,Plastic packaging
+15 01 03,3,False,15,15 01,Wooden packaging
+15 01 04,3,False,15,15 01,Metallic packaging
+15 01 05,3,False,15,15 01,Composite packaging
+15 01 06,3,False,15,15 01,Mixed packaging
+15 01 07,3,False,15,15 01,Glass packaging
+15 01 09,3,False,15,15 01,Textile packaging
+15 01 10,3,True,15,15 01,Packaging containing residues of or contaminated by hazardous substances
+15 01 11,3,True,15,15 01,"Metallic packaging containing a hazardous solid porous matrix (for example asbestos), including empty pressure containers"
+15 02,2,False,15,15 02,"Absorbents, filter materials, wiping cloths and protective clothing"
+15 02 02,3,True,15,15 02,"Absorbents, filter materials (including oil filters not otherwise specified), wiping cloths, protective clothing contaminated by hazardous substances"
+15 02 03,3,False,15,15 02,"Absorbents, filter materials, wiping cloths and protective clothing other than those mentioned in 15 02 02"
+16,1,False,16,,Wastes not otherwise specified in the list
+16 01,2,False,16,16 01,"End-of-life vehicles from different means of transport (including off-road machinery) and wastes from dismantling of end-of-life vehicles and vehicle maintenance (except 13, 14, 16 06 and 16 08)"
+16 01 03,3,False,16,16 01,End-of-life tyres
+16 01 04,3,True,16,16 01,End-of-life vehicles
+16 01 06,3,False,16,16 01,"End-of-life vehicles, containing neither liquids nor other hazardous components"
+16 01 07,3,True,16,16 01,Oil filters
+16 01 08,3,True,16,16 01,Components containing mercury
+16 01 09,3,True,16,16 01,Components containing PCBs
+16 01 10,3,True,16,16 01,Explosive components (for example air bags)
+16 01 11,3,True,16,16 01,Brake pads containing asbestos
+16 01 12,3,False,16,16 01,Brake pads other than those mentioned in 16 01 11
+16 01 13,3,True,16,16 01,Brake fluids
+16 01 14,3,True,16,16 01,Antifreeze fluids containing hazardous substances
+16 01 15,3,False,16,16 01,Antifreeze fluids other than those mentioned in 16 01 14
+16 01 16,3,False,16,16 01,Tanks for liquefied gas
+16 01 17,3,False,16,16 01,Ferrous metal
+16 01 18,3,False,16,16 01,Non-ferrous metal
+16 01 19,3,False,16,16 01,Plastic
+16 01 20,3,False,16,16 01,Glass
+16 01 21,3,True,16,16 01,Hazardous components other than those mentioned in 16 01 07 to 16 01 11 and 16 01 13 and 16 01 14
+16 01 22,3,False,16,16 01,Components not otherwise specified
+16 01 99,3,False,16,16 01,Wastes not otherwise specified
+16 02,2,False,16,16 02,Wastes from electrical and electronic equipment
+16 02 09,3,True,16,16 02,Transformers and capacitors containing PCBs
+16 02 10,3,True,16,16 02,Discarded equipment containing or contaminated by PCBs other than those mentioned in 16 02 09
+16 02 11,3,True,16,16 02,"Discarded equipment containing chlorofluorocarbons, HCFC, HFC"
+16 02 12,3,True,16,16 02,Discarded equipment containing free asbestos
+16 02 13,3,True,16,16 02,Discarded equipment containing hazardous components (1) other than those mentioned in 16 02 09 to 16 02 12
+16 02 14,3,False,16,16 02,Discarded equipment other than those mentioned in 16 02 09 to 16 02 13
+16 02 15,3,True,16,16 02,Hazardous components removed from discarded equipment
+16 02 16,3,False,16,16 02,Components removed from discarded equipment other than those mentioned in 16 02 15
+16 03,2,False,16,16 03,Off-specification batches and unused products
+16 03 03,3,True,16,16 03,Inorganic wastes containing hazardous substances
+16 03 04,3,False,16,16 03,Inorganic wastes other than those mentioned in 16 03 03
+16 03 05,3,True,16,16 03,Organic wastes containing hazardous substances
+16 03 06,3,False,16,16 03,Organic wastes other than those mentioned in 16 03 05
+16 03 07,3,True,16,16 03,Metallic mercury
+16 04,2,False,16,16 04,Waste explosives
+16 04 01,3,True,16,16 04,Waste ammunition
+16 04 02,3,True,16,16 04,Fireworks wastes
+16 04 03,3,True,16,16 04,Other waste explosives
+16 05,2,False,16,16 05,Gases in pressure containers and discarded chemicals
+16 05 04,3,True,16,16 05,Gases in pressure containers (including halons) containing hazardous substances
+16 05 05,3,False,16,16 05,Gases in pressure containers other than those mentioned in 16 05 04
+16 05 06,3,True,16,16 05,"Laboratory chemicals, consisting of or containing hazardous substances, including mixtures of laboratory chemicals"
+16 05 07,3,True,16,16 05,Discarded inorganic chemicals consisting of or containing hazardous substances
+16 05 08,3,True,16,16 05,Discarded organic chemicals consisting of or containing hazardous substances
+16 05 09,3,False,16,16 05,"Discarded chemicals other than those mentioned in 16 05 06, 16 05 07 or 16 05 08"
+16 06,2,False,16,16 06,Batteries and accumulators
+16 06 01,3,True,16,16 06,Lead batteries
+16 06 02,3,True,16,16 06,Ni-Cd batteries
+16 06 03,3,True,16,16 06,Mercury-containing batteries
+16 06 04,3,False,16,16 06,Alkaline batteries (except 16 06 03)
+16 06 05,3,False,16,16 06,Other batteries and accumulators
+16 06 06,3,True,16,16 06,Separately collected electrolyte from batteries and accumulators
+16 07,2,False,16,16 07,"Wastes from transport tank, storage tank and barrel cleaning (except 05 and 13)"
+16 07 08,3,True,16,16 07,Wastes containing oil
+16 07 09,3,True,16,16 07,Wastes containing other hazardous substances
+16 07 99,3,False,16,16 07,Wastes not otherwise specified
+16 08,2,False,16,16 08,Spent catalysts
+16 08 01,3,False,16,16 08,"Spent catalysts containing gold, silver, rhenium, rhodium, palladium, iridium or platinum (except 16 08 07)"
+16 08 02,3,True,16,16 08,Spent catalysts containing hazardous transition metals or hazardous transition metal compounds
+16 08 03,3,False,16,16 08,Spent catalysts containing transition metals or transition metal compounds not otherwise specified
+16 08 04,3,False,16,16 08,Spent fluid catalytic cracking catalysts (except 16 08 07)
+16 08 05,3,True,16,16 08,Spent catalysts containing phosphoric acid
+16 08 06,3,True,16,16 08,Spent liquids used as catalysts
+16 08 07,3,True,16,16 08,Spent catalysts contaminated with hazardous substances
+16 09,2,False,16,16 09,Oxidising substances
+16 09 01,3,True,16,16 09,"Permanganates, for example potassium permanganate"
+16 09 02,3,True,16,16 09,"Chromates, for example potassium chromate, potassium or sodium dichromate"
+16 09 03,3,True,16,16 09,"Peroxides, for example hydrogen peroxide"
+16 09 04,3,True,16,16 09,"Oxidising substances, not otherwise specified"
+16 10,2,False,16,16 10,Aqueous liquid wastes destined for off-site treatment
+16 10 01,3,True,16,16 10,Aqueous liquid wastes containing hazardous substances
+16 10 02,3,False,16,16 10,Aqueous liquid wastes other than those mentioned in 16 10 01
+16 10 03,3,True,16,16 10,Aqueous concentrates containing hazardous substances
+16 10 04,3,False,16,16 10,Aqueous concentrates other than those mentioned in 16 10 03
+16 11,2,False,16,16 11,Waste linings and refractories
+16 11 01,3,True,16,16 11,Carbon-based linings and refractories from metallurgical processes containing hazardous substances
+16 11 02,3,False,16,16 11,Carbon-based linings and refractories from metallurgical processes others than those mentioned in 16 11 01
+16 11 03,3,True,16,16 11,Other linings and refractories from metallurgical processes containing hazardous substances
+16 11 04,3,False,16,16 11,Other linings and refractories from metallurgical processes other than those mentioned in 16 11 03
+16 11 05,3,True,16,16 11,Linings and refractories from non-metallurgical processes containing hazardous substances
+16 11 06,3,False,16,16 11,Linings and refractories from non-metallurgical processes others than those mentioned in 16 11 05
+17,1,False,17,,Construction and demolition wastes (including excavated soil from contaminated sites)
+17 01,2,False,17,17 01,"Concrete, bricks, tiles and ceramics"
+17 01 01,3,False,17,17 01,Concrete
+17 01 02,3,False,17,17 01,Bricks
+17 01 03,3,False,17,17 01,Tiles and ceramics
+17 01 06,3,True,17,17 01,"Mixtures of, or separate fractions of concrete, bricks, tiles and ceramics containing hazardous substances"
+17 01 07,3,False,17,17 01,"Mixtures of concrete, bricks, tiles and ceramics other than those mentioned in 17 01 06"
+17 02,2,False,17,17 02,"Wood, glass and plastic"
+17 02 01,3,False,17,17 02,Wood
+17 02 02,3,False,17,17 02,Glass
+17 02 03,3,False,17,17 02,Plastic
+17 02 04,3,True,17,17 02,"Glass, plastic and wood containing or contaminated with hazardous substances"
+17 03,2,False,17,17 03,"Bituminous mixtures, coal tar and tarred products"
+17 03 01,3,True,17,17 03,Bituminous mixtures containing coal tar
+17 03 02,3,False,17,17 03,Bituminous mixtures other than those mentioned in 17 03 01
+17 03 03,3,True,17,17 03,Coal tar and tarred products
+17 04,2,False,17,17 04,Metals (including their alloys)
+17 04 01,3,False,17,17 04,"Copper, bronze, brass"
+17 04 02,3,False,17,17 04,Aluminium
+17 04 03,3,False,17,17 04,Lead
+17 04 04,3,False,17,17 04,Zinc
+17 04 05,3,False,17,17 04,Iron and steel
+17 04 06,3,False,17,17 04,Tin
+17 04 07,3,False,17,17 04,Mixed metals
+17 04 09,3,True,17,17 04,Metal waste contaminated with hazardous substances
+17 04 10,3,True,17,17 04,"Cables containing oil, coal tar and other hazardous substances"
+17 04 11,3,False,17,17 04,Cables other than those mentioned in 17 04 10
+17 05,2,False,17,17 05,"Soil (including excavated soil from contaminated sites), stones and dredging spoil"
+17 05 03,3,True,17,17 05,Soil and stones containing hazardous substances
+17 05 04,3,False,17,17 05,Soil and stones other than those mentioned in 17 05 03
+17 05 05,3,True,17,17 05,Dredging spoil containing hazardous substances
+17 05 06,3,False,17,17 05,Dredging spoil other than those mentioned in 17 05 05
+17 05 07,3,True,17,17 05,Track ballast containing hazardous substances
+17 05 08,3,False,17,17 05,Track ballast other than those mentioned in 17 05 07
+17 06,2,False,17,17 06,Insulation materials and asbestos-containing construction materials
+17 06 01,3,True,17,17 06,Insulation materials containing asbestos
+17 06 03,3,True,17,17 06,Other insulation materials consisting of or containing hazardous substances
+17 06 04,3,False,17,17 06,Insulation materials other than those mentioned in 17 06 01 and 17 06 03
+17 06 05,3,True,17,17 06,Construction materials containing asbestos
+17 08,2,False,17,17 08,Gypsum-based construction material
+17 08 01,3,True,17,17 08,Gypsum-based construction materials contaminated with hazardous substances
+17 08 02,3,False,17,17 08,Gypsum-based construction materials other than those mentioned in 17 08 01
+17 09,2,False,17,17 09,Other construction and demolition wastes
+17 09 01,3,True,17,17 09,Construction and demolition wastes containing mercury
+17 09 02,3,True,17,17 09,"Construction and demolition wastes containing PCB (for example PCB-containing sealants, PCB-containing resin-based floorings, PCB-containing sealed glazing units, PCB-containing capacitors)"
+17 09 03,3,True,17,17 09,Other construction and demolition wastes (including mixed wastes) containing hazardous substances
+17 09 04,3,False,17,17 09,"Mixed construction and demolition wastes other than those mentioned in 17 09 01, 17 09 02 and 17 09 03"
+18,1,False,18,,Wastes from human or animal health care and/or related research (except kitchen and restaurant wastes not arising from immediate health care)
+18 01,2,False,18,18 01,"Wastes from natal care, diagnosis, treatment or prevention of disease in humans"
+18 01 01,3,False,18,18 01,Sharps (except 18 01 03)
+18 01 02,3,False,18,18 01,Body parts and organs including blood bags and blood preserves (except 18 01 03)
+18 01 03,3,True,18,18 01,Wastes whose collection and disposal is subject to special requirements in order to prevent infection
+18 01 04,3,False,18,18 01,"Wastes whose collection and disposal is not subject to special requirements in order to prevent infection (for example dressings, plaster casts, linen, disposable clothing, diapers)"
+18 01 06,3,True,18,18 01,Chemicals consisting of or containing hazardous substances
+18 01 07,3,False,18,18 01,Chemicals other than those mentioned in 18 01 06
+18 01 08,3,True,18,18 01,Cytotoxic and cytostatic medicines
+18 01 09,3,False,18,18 01,Medicines other than those mentioned in 18 01 08
+18 01 10,3,True,18,18 01,Amalgam waste from dental care
+18 02,2,False,18,18 02,"Wastes from research, diagnosis, treatment or prevention of disease involving animals"
+18 02 01,3,False,18,18 02,Sharps (except 18 02 02)
+18 02 02,3,True,18,18 02,Wastes whose collection and disposal is subject to special requirements in order to prevent infection
+18 02 03,3,False,18,18 02,Wastes whose collection and disposal is not subject to special requirements in order to prevent infection
+18 02 05,3,True,18,18 02,Chemicals consisting of or containing hazardous substances
+18 02 06,3,False,18,18 02,Chemicals other than those mentioned in 18 02 05
+18 02 07,3,True,18,18 02,Cytotoxic and cytostatic medicines
+18 02 08,3,False,18,18 02,Medicines other than those mentioned in 18 02 07
+19,1,False,19,,"Wastes from waste management facilities, off-site waste water treatment plants and the preparation of water intended for human consumption and water for industrial use"
+19 01,2,False,19,19 01,Wastes from incineration or pyrolysis of waste
+19 01 02,3,False,19,19 01,Ferrous materials removed from bottom ash
+19 01 05,3,True,19,19 01,Filter cake from gas treatment
+19 01 06,3,True,19,19 01,Aqueous liquid wastes from gas treatment and other aqueous liquid wastes
+19 01 07,3,True,19,19 01,Solid wastes from gas treatment
+19 01 10,3,True,19,19 01,Spent activated carbon from flue-gas treatment
+19 01 11,3,True,19,19 01,Bottom ash and slag containing hazardous substances
+19 01 12,3,False,19,19 01,Bottom ash and slag other than those mentioned in 19 01 11
+19 01 13,3,True,19,19 01,Fly ash containing hazardous substances
+19 01 14,3,False,19,19 01,Fly ash other than those mentioned in 19 01 13
+19 01 15,3,True,19,19 01,Boiler dust containing hazardous substances
+19 01 16,3,False,19,19 01,Boiler dust other than those mentioned in 19 01 15
+19 01 17,3,True,19,19 01,Pyrolysis wastes containing hazardous substances
+19 01 18,3,False,19,19 01,Pyrolysis wastes other than those mentioned in 19 01 17
+19 01 19,3,False,19,19 01,Sands from fluidised beds
+19 01 99,3,False,19,19 01,Wastes not otherwise specified
+19 02,2,False,19,19 02,"Wastes from physico/chemical treatments of waste (including dechromatation, decyanidation, neutralisation)"
+19 02 03,3,False,19,19 02,Premixed wastes composed only of non-hazardous wastes
+19 02 04,3,True,19,19 02,Premixed wastes composed of at least one hazardous waste
+19 02 05,3,True,19,19 02,Sludges from physico/chemical treatment containing hazardous substances
+19 02 06,3,False,19,19 02,Sludges from physico/chemical treatment other than those mentioned in 19 02 05
+19 02 07,3,True,19,19 02,Oil and concentrates from separation
+19 02 08,3,True,19,19 02,Liquid combustible wastes containing hazardous substances
+19 02 09,3,True,19,19 02,Solid combustible wastes containing hazardous substances
+19 02 10,3,False,19,19 02,Combustible wastes other than those mentioned in 19 02 08 and 19 02 09
+19 02 11,3,True,19,19 02,Other wastes containing hazardous substances
+19 02 99,3,False,19,19 02,Wastes not otherwise specified
+19 03,2,False,19,19 03,Stabilised/solidified wastes
+19 03 04,3,True,19,19 03,"Wastes marked as hazardous, partly stabilised other than 19 03 08"
+19 03 05,3,False,19,19 03,Stabilised wastes other than those mentioned in 19 03 04
+19 03 06,3,True,19,19 03,"Wastes marked as hazardous, solidified"
+19 03 07,3,False,19,19 03,Solidified wastes other than those mentioned in 19 03 06
+19 03 08,3,True,19,19 03,Partly stabilised mercury
+19 04,2,False,19,19 04,Vitrified waste and wastes from vitrification
+19 04 01,3,False,19,19 04,Vitrified waste
+19 04 02,3,True,19,19 04,Fly ash and other flue-gas treatment wastes
+19 04 03,3,True,19,19 04,Non-vitrified solid phase
+19 04 04,3,False,19,19 04,Aqueous liquid wastes from vitrified waste tempering
+19 05,2,False,19,19 05,Wastes from aerobic treatment of solid wastes
+19 05 01,3,False,19,19 05,Non-composted fraction of municipal and similar wastes
+19 05 02,3,False,19,19 05,Non-composted fraction of animal and vegetable waste
+19 05 03,3,False,19,19 05,Off-specification compost
+19 05 99,3,False,19,19 05,Wastes not otherwise specified
+19 06,2,False,19,19 06,Wastes from anaerobic treatment of waste
+19 06 03,3,False,19,19 06,Liquor from anaerobic treatment of municipal waste
+19 06 04,3,False,19,19 06,Digestate from anaerobic treatment of municipal waste
+19 06 05,3,False,19,19 06,Liquor from anaerobic treatment of animal and vegetable waste
+19 06 06,3,False,19,19 06,Digestate from anaerobic treatment of animal and vegetable waste
+19 06 99,3,False,19,19 06,Wastes not otherwise specified
+19 07,2,False,19,19 07,Landfill leachate
+19 07 02,3,True,19,19 07,Landfill leachate containing hazardous substances
+19 07 03,3,False,19,19 07,Landfill leachate other than those mentioned in 19 07 02
+19 08,2,False,19,19 08,Wastes from waste water treatment plants not otherwise specified
+19 08 01,3,False,19,19 08,Screenings
+19 08 02,3,False,19,19 08,Waste from desanding
+19 08 05,3,False,19,19 08,Sludges from treatment of urban waste water
+19 08 06,3,True,19,19 08,Saturated or spent ion exchange resins
+19 08 07,3,True,19,19 08,Solutions and sludges from regeneration of ion exchangers
+19 08 08,3,True,19,19 08,Membrane system waste containing heavy metals
+19 08 09,3,False,19,19 08,Grease and oil mixture from oil/water separation containing only edible oil and fats
+19 08 10,3,True,19,19 08,Grease and oil mixture from oil/water separation other than those mentioned in 19 08 09
+19 08 11,3,True,19,19 08,Sludges containing hazardous substances from biological treatment of industrial waste water
+19 08 12,3,False,19,19 08,Sludges from biological treatment of industrial waste water other than those mentioned in 19 08 11
+19 08 13,3,True,19,19 08,Sludges containing hazardous substances from other treatment of industrial waste water
+19 08 14,3,False,19,19 08,Sludges from other treatment of industrial waste water other than those mentioned in 19 08 13
+19 08 99,3,False,19,19 08,Wastes not otherwise specified
+19 09,2,False,19,19 09,Wastes from the preparation of water intended for human consumption or water for industrial use
+19 09 01,3,False,19,19 09,Solid waste from primary filtration and screenings
+19 09 02,3,False,19,19 09,Sludges from water clarification
+19 09 03,3,False,19,19 09,Sludges from decarbonation
+19 09 04,3,False,19,19 09,Spent activated carbon
+19 09 05,3,False,19,19 09,Saturated or spent ion exchange resins
+19 09 06,3,False,19,19 09,Solutions and sludges from regeneration of ion exchangers
+19 09 99,3,False,19,19 09,Wastes not otherwise specified
+19 10,2,False,19,19 10,Wastes from shredding of metal-containing wastes
+19 10 01,3,False,19,19 10,Iron and steel waste
+19 10 02,3,False,19,19 10,Non-ferrous waste
+19 10 03,3,True,19,19 10,Fluff-light fraction and dust containing hazardous substances
+19 10 04,3,False,19,19 10,Fluff-light fraction and dust other than those mentioned in 19 10 03
+19 10 05,3,True,19,19 10,Other fractions containing hazardous substances
+19 10 06,3,False,19,19 10,Other fractions other than those mentioned in 19 10 05
+19 11,2,False,19,19 11,Wastes from oil regeneration
+19 11 01,3,True,19,19 11,Spent filter clays
+19 11 02,3,True,19,19 11,Acid tars
+19 11 03,3,True,19,19 11,Aqueous liquid wastes
+19 11 04,3,True,19,19 11,Wastes from cleaning of fuel with bases
+19 11 05,3,True,19,19 11,Sludges from on-site effluent treatment containing hazardous substances
+19 11 06,3,False,19,19 11,Sludges from on-site effluent treatment other than those mentioned in 19 11 05
+19 11 07,3,True,19,19 11,Wastes from flue-gas cleaning
+19 11 99,3,False,19,19 11,Wastes not otherwise specified
+19 12,2,False,19,19 12,"Wastes from the mechanical treatment of waste (for example sorting, crushing, compacting, pelletising) not otherwise specified"
+19 12 01,3,False,19,19 12,Paper and cardboard
+19 12 02,3,False,19,19 12,Ferrous metal
+19 12 03,3,False,19,19 12,Non-ferrous metal
+19 12 04,3,False,19,19 12,Plastic and rubber
+19 12 05,3,False,19,19 12,Glass
+19 12 06,3,True,19,19 12,Wood containing hazardous substances
+19 12 07,3,False,19,19 12,Wood other than that mentioned in 19 12 06
+19 12 08,3,False,19,19 12,Textiles
+19 12 09,3,False,19,19 12,"Minerals (for example sand, stones)"
+19 12 10,3,False,19,19 12,Combustible waste (refuse derived fuel)
+19 12 11,3,True,19,19 12,Other wastes (including mixtures of materials) from mechanical treatment of waste containing hazardous substances
+19 12 12,3,False,19,19 12,Other wastes (including mixtures of materials) from mechanical treatment of wastes other than those mentioned in 19 12 11
+19 13,2,False,19,19 13,Wastes from soil and groundwater remediation
+19 13 01,3,True,19,19 13,Solid wastes from soil remediation containing hazardous substances
+19 13 02,3,False,19,19 13,Solid wastes from soil remediation other than those mentioned in 19 13 01
+19 13 03,3,True,19,19 13,Sludges from soil remediation containing hazardous substances
+19 13 04,3,False,19,19 13,Sludges from soil remediation other than those mentioned in 19 13 03
+19 13 05,3,True,19,19 13,Sludges from groundwater remediation containing hazardous substances
+19 13 06,3,False,19,19 13,Sludges from groundwater remediation other than those mentioned in 19 13 05
+19 13 07,3,True,19,19 13,Aqueous liquid wastes and aqueous concentrates from groundwater remediation containing hazardous substances
+19 13 08,3,False,19,19 13,Aqueous liquid wastes and aqueous concentrates from groundwater remediation other than those mentioned in 19 13 07
+20,1,False,20,,"Municipal wastes (household waste and similar commercial, industrial and institutional wastes) including separately collected fractions"
+20 01,2,False,20,20 01,Separately collected fractions (except 15 01)
+20 01 01,3,False,20,20 01,Paper and cardboard
+20 01 02,3,False,20,20 01,Glass
+20 01 08,3,False,20,20 01,Biodegradable kitchen and canteen waste
+20 01 10,3,False,20,20 01,Clothes
+20 01 11,3,False,20,20 01,Textiles
+20 01 13,3,True,20,20 01,Solvents
+20 01 14,3,True,20,20 01,Acids
+20 01 15,3,True,20,20 01,Alkalines
+20 01 17,3,True,20,20 01,Photochemicals
+20 01 19,3,True,20,20 01,Pesticides
+20 01 21,3,True,20,20 01,Fluorescent tubes and other mercury-containing waste
+20 01 23,3,True,20,20 01,Discarded equipment containing chlorofluorocarbons
+20 01 25,3,False,20,20 01,Edible oil and fat
+20 01 26,3,True,20,20 01,Oil and fat other than those mentioned in 20 01 25
+20 01 27,3,True,20,20 01,"Paint, inks, adhesives and resins containing hazardous substances"
+20 01 28,3,False,20,20 01,"Paint, inks, adhesives and resins other than those mentioned in 20 01 27"
+20 01 29,3,True,20,20 01,Detergents containing hazardous substances
+20 01 30,3,False,20,20 01,Detergents other than those mentioned in 20 01 29
+20 01 31,3,True,20,20 01,Cytotoxic and cytostatic medicines
+20 01 32,3,False,20,20 01,Medicines other than those mentioned in 20 01 31
+20 01 33,3,True,20,20 01,"Batteries and accumulators included in 16 06 01, 16 06 02 or 16 06 03 and unsorted batteries and accumulators containing these batteries"
+20 01 34,3,False,20,20 01,Batteries and accumulators other than those mentioned in 20 01 33
+20 01 35,3,True,20,20 01,Discarded electrical and electronic equipment other than those mentioned in 20 01 21 and 20 01 23 containing hazardous components (1)
+20 01 36,3,False,20,20 01,"Discarded electrical and electronic equipment other than those mentioned in 20 01 21, 20 01 23 and 20 01 35"
+20 01 37,3,True,20,20 01,Wood containing hazardous substances
+20 01 38,3,False,20,20 01,Wood other than that mentioned in 20 01 37
+20 01 39,3,False,20,20 01,Plastics
+20 01 40,3,False,20,20 01,Metals
+20 01 41,3,False,20,20 01,Wastes from chimney sweeping
+20 01 99,3,False,20,20 01,Other fractions not otherwise specified
+20 02,2,False,20,20 02,Garden and park wastes (including cemetery waste)
+20 02 01,3,False,20,20 02,Biodegradable waste
+20 02 02,3,False,20,20 02,Soil and stones
+20 02 03,3,False,20,20 02,Other non-biodegradable wastes
+20 03,2,False,20,20 03,Other municipal wastes
+20 03 01,3,False,20,20 03,Mixed municipal waste
+20 03 02,3,False,20,20 03,Waste from markets
+20 03 03,3,False,20,20 03,Street-cleaning residues
+20 03 04,3,False,20,20 03,Septic tank sludge
+20 03 06,3,False,20,20 03,Waste from sewage cleaning
+20 03 07,3,False,20,20 03,Bulky waste
+20 03 99,3,False,20,20 03,Municipal wastes not otherwise specified

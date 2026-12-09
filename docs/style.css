@@ -1,0 +1,45 @@
+/* style.css - how the page looks. Each block picks elements and sets their appearance. */
+
+/* Reset the default spacing browsers add, and use a clean system font */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1f2933;
+  height: 100vh;               /* the page fills exactly the window height */
+  display: flex;
+  flex-direction: column;      /* header on top, main area below */
+}
+
+header { padding: 12px 20px; background: #1f4e5f; color: white; }
+header h1 { margin: 0; font-size: 20px; }
+#sample-banner { margin: 6px 0 0; padding: 4px 8px; background: #f6c343; color: #1f2933;
+                 border-radius: 4px; display: inline-block; font-size: 14px; }
+
+/* The main area: side panel on the left, map fills the rest */
+main { flex: 1; display: flex; min-height: 0; }
+#panel { width: 330px; overflow-y: auto; padding: 12px 16px; border-right: 1px solid #d9e2ec; }
+#panel h2 { font-size: 16px; margin: 4px 0; }
+.hint { font-size: 13px; color: #52606d; margin: 0 0 8px; }
+.buttons button { margin-right: 6px; padding: 4px 10px; cursor: pointer; }
+#map { flex: 1; }
+
+/* The list of chapters */
+#chapter-list { list-style: none; padding: 0; margin: 10px 0 0; }
+#chapter-list li { margin-bottom: 6px; font-size: 13px; }
+#chapter-list label { display: flex; gap: 6px; align-items: flex-start; cursor: pointer; }
+#chapter-list .count { color: #52606d; white-space: nowrap; }
+#chapter-list li.empty { color: #9aa5b1; }      /* chapters without sites are greyed out */
+.swatch { width: 12px; height: 12px; border-radius: 50%; flex: none; margin-top: 3px; }
+
+/* The popup that opens when you click a site */
+.popup h3 { margin: 0 0 4px; font-size: 15px; }
+.popup table { border-collapse: collapse; margin-top: 6px; }
+.popup td { padding: 2px 8px 2px 0; font-size: 13px; }
+.popup .source { color: #52606d; font-size: 12px; margin-top: 6px; }
+
+/* On narrow screens (phones) put the panel above the map */
+@media (max-width: 700px) {
+  main { flex-direction: column; }
+  #panel { width: auto; max-height: 40vh; border-right: none; border-bottom: 1px solid #d9e2ec; }
+}

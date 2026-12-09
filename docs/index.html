@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!--
+  index.html - the page itself. HTML describes WHAT is on the page:
+  a header, a side panel with checkboxes, and a map area.
+  The look is in style.css, the behaviour is in app.js.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Makes the page scale properly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waste Stream Map, Netherlands</title>
+  <!-- Leaflet is the map library; we keep a copy in lib/ so the app works without other websites -->
+  <link rel="stylesheet" href="lib/leaflet/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Waste Stream Map, Netherlands</h1>
+    <!-- This banner is shown only while the map runs on sample data (app.js decides) -->
+    <p id="sample-banner" hidden>Sample data: these sites are made up to test the app. Real EU data follows.</p>
+  </header>
+
+  <main>
+    <aside id="panel">
+      <h2>Waste categories</h2>
+      <p class="hint">EU List of Waste chapters. Tick a chapter to show its sites.</p>
+      <div class="buttons">
+        <button id="select-all" type="button">All</button>
+        <button id="select-none" type="button">None</button>
+      </div>
+      <!-- app.js fills this list with one checkbox per chapter -->
+      <ul id="chapter-list"></ul>
+    </aside>
+
+    <!-- Leaflet draws the map inside this empty box -->
+    <div id="map"></div>
+  </main>
+
+  <script src="lib/leaflet/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
